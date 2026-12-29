@@ -1,9 +1,10 @@
 # The Indian *Book of Physiognomy*
 
-**Source:** St Petersburg, National Library of Russia, Evr.-Arab. II 2181. Numbers are those of the images in the Ktiv record; R and L are the right and left page of a picture.
-**How it was read:** from the MiDRASH machine transcription (CC BY 4.0), whose raw text is there for comparison. The photographs were not compared. Plain confusions of like letters (ד/ר, ב/כ, ה/ח) are corrected in [ ].
-**Signs:** [ ] letters or words corrected or supplied; ... unread or left out; (?) doubtful.
-**Sanskrit:** *Shardulakarna-avadana*, chapter 13, from the GRETIL e-text (typed by M. Sugita from the edition of S. Mukhopadhyaya, 1954, pp. 187-189; CC BY-NC-SA 4.0); *Brihatsamhita*, from the GRETIL e-text (M. Yano and M. Sugita, from the edition of A. V. Tripathi; same licence), chapters 67 and 69, which are 68 and 70 in other editions.
+- **Source:** St Petersburg, National Library of Russia, Evr.-Arab. II 2181. Numbers are those of the images in the Ktiv record; R and L are the right and left page of a picture.
+- **Read from:** the MiDRASH machine transcription (CC BY 4.0), whose raw text is there for comparison. The photographs were not compared. Plain confusions of like letters (ד/ר, ב/כ, ה/ח) are corrected in [ ].
+- **Signs:** [ ] letters or words corrected or supplied; ... unread or left out; (?) doubtful.
+- **Sanskrit:** *Shardulakarna-avadana*, chapter 13, from the GRETIL e-text (typed by M. Sugita from the edition of S. Mukhopadhyaya, 1954, pp. 187-189; CC BY-NC-SA 4.0); *Brihatsamhita*, from the GRETIL e-text (M. Yano and M. Sugita, from the edition of A. V. Tripathi; same licence), chapters 67 and 69, which are 68 and 70 in other editions.
+
 About the find: [06-body-marks](../finds/06-body-marks.md).
 
 ## 1. The girls' chapter

@@ -1,8 +1,8 @@
 # Thomas A. Sorrell, *Life of Thomas A. Sorrell; or, Hidden Crimes in America* (1901)
 
-**Where:** US National Archives, Navy pension file of Thomas A. Sorrell, alias Thomas A. Martin, certificate 32618, card 3 of 3, [record 64719166](https://catalog.archives.gov/id/64719166)
-**Read from:** machine transcription (US National Archives)
-**Full text:** [pages 4 to 20, with the gaps marked](../texts/11-sorrell.md)
+- **Where:** US National Archives, Navy pension file of Thomas A. Sorrell, alias Thomas A. Martin, certificate 32618, card 3 of 3, [record 64719166](https://catalog.archives.gov/id/64719166)
+- **Read from:** machine transcription (US National Archives)
+- **Full text:** [pages 4 to 20, with the gaps marked](../texts/11-sorrell.md)
 
 The printed autobiography of a Black sailor, fireman and racehorse trainer from Baltimore, 20 pages long, which he published himself in Washington. He filed a copy with his claim for a pension. He tells of going to sea in 1860 on what proved to be a slave ship, of a street fight in New York in which he killed a man, and of twelve years in New York asylums, where he says he saw patients murdered.
 

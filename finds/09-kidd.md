@@ -1,8 +1,8 @@
 # Captain Kidd's letters to the Dutch in India, 1697
 
-**Where:** The Hague, Nationaal Archief, 1.04.02 (archive of the Dutch East India Company), no. 1593, [image 0613, f. 557](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1593/file/NL-HaNA_1.04.02_1593_0613), and other pages of nos. 1593, 1607 and 1627
-**Read from:** photographs
-**Full text:** [all the letters, with English](../texts/09-kidd.md)
+- **Where:** The Hague, Nationaal Archief, 1.04.02 (archive of the Dutch East India Company), no. 1593, [image 0613, f. 557](https://www.nationaalarchief.nl/onderzoeken/archief/1.04.02/invnr/1593/file/NL-HaNA_1.04.02_1593_0613), and other pages of nos. 1593, 1607 and 1627
+- **Read from:** photographs
+- **Full text:** [all the letters, with English](../texts/09-kidd.md)
 
 William Kidd sailed from England in 1696 to hunt pirates and was hanged for piracy and murder in 1701. In November and December 1697 his ship lay off two Dutch forts in south-west India. The Dutch wrote to him, and he answered four times. One letter survives in English, in a clerk's copy; one in Dutch translation; two in summary. With them are statements by people from a ship he had just taken, and a description of the man.
 

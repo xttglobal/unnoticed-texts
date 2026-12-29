@@ -1,8 +1,8 @@
 # The surviving "lost book" of al-Hallaj is the preface of another
 
-**Where:** St Petersburg, National Library of Russia, Evr.-Arab. I 4885, fols. 48a-49a ([record and pictures](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001565500205171/NLI) in the National Library of Israel's Ktiv, images 56 and 57)
-**Read from:** the photograph of these pages printed by P. Basharin ([article of 2009](https://islamology.in/journal/article/view/33), pp. 43-44), with the MiDRASH machine transcription (CC BY 4.0) beside it
-**Full text:** [the two texts in columns](../texts/04-hallaj.md)
+- **Where:** St Petersburg, National Library of Russia, Evr.-Arab. I 4885, fols. 48a-49a ([record and pictures](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001565500205171/NLI) in the National Library of Israel's Ktiv, images 56 and 57)
+- **Read from:** the photograph of these pages printed by P. Basharin ([article of 2009](https://islamology.in/journal/article/view/33), pp. 43-44), with the MiDRASH machine transcription (CC BY 4.0) beside it
+- **Full text:** [the two texts in columns](../texts/04-hallaj.md)
 
 Al-Husayn ibn Mansur al-Hallaj, the mystic put to death in Baghdad in 922, wrote a book called *Kitab al-Sayhur fi naqd al-duhur* (the last words mean "on the undoing of the ages"), which is lost. Three small pages of Arabic in Hebrew letters, copied by a Karaite Jew about the thirteenth century, carry his name and a title that L. Massignon read as this one (the manuscript has *al-Zuhur*), and have been printed as its opening. They are the preface, shortened, of the *Minhaj al-'abidin* ("The Path of the Worshippers"), a guide to the devout life that goes under the name of al-Ghazali (died 1111).
 

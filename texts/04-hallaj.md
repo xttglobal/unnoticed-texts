@@ -1,8 +1,9 @@
 # The "Book of al-Hallaj" and the preface of the *Minhaj al-'abidin*
 
-**Left:** St Petersburg, National Library of Russia, Evr.-Arab. I 4885, fols. 48a-49a, read from the photograph in P. Basharin's article of 2009 (pp. 43-44) and compared with the MiDRASH machine transcription (CC BY 4.0).
-**Right:** *Minhaj al-'abidin*, Cairo, Mustafa al-Babi al-Halabi, Ramadan 1337 (1919), pp. 2-3, read from the [scan](https://archive.org/details/AAlexandrina-145715).
-**Signs:** a dash means that the words are not in the manuscript. In the English, words in ⟨ ⟩ stand only in the *Minhaj*. An asterisk marks a word where the two differ; see the notes. A stroke / marks a new line in the manuscript. The word order of both is untouched.
+- **Left:** St Petersburg, National Library of Russia, Evr.-Arab. I 4885, fols. 48a-49a, read from the photograph in P. Basharin's article of 2009 (pp. 43-44) and compared with the MiDRASH machine transcription (CC BY 4.0).
+- **Right:** *Minhaj al-'abidin*, Cairo, Mustafa al-Babi al-Halabi, Ramadan 1337 (1919), pp. 2-3, read from the [scan](https://archive.org/details/AAlexandrina-145715).
+- **Signs:** a dash means that the words are not in the manuscript. In the English, words in ⟨ ⟩ stand only in the *Minhaj*. An asterisk marks a word where the two differ; see the notes. A stroke / marks a new line in the manuscript. The word order of both is untouched.
+
 About the find: [04-hallaj](../finds/04-hallaj.md).
 
 Heading in the manuscript: כתאב אלט̇הור פי נקץ̇ אלדהור לחסין / בן מנצור אלחלאג̇, "Book of al-Zuhur on the undoing of the ages, by Husayn b. Mansur al-Hallaj". Massignon corrected the third letter to read *al-Sayhur*, the title in the medieval sources.

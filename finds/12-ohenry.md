@@ -1,8 +1,8 @@
 # O. Henry, "McManus, Professional" (1903)
 
-**Where:** *The Wichita Daily Eagle* (Wichita, Kansas), Sunday 9 August 1903, [image 18 of the issue](https://www.loc.gov/resource/sn82014635/1903-08-09/ed-1/?sp=18), Library of Congress
-**Read from:** photographs, with *The Lowell Sun* of 14 August 1903, printed from the same plates, where the page is damaged
-**Full text:** [the whole story](../texts/12-ohenry.md), about 3,000 words
+- **Where:** *The Wichita Daily Eagle* (Wichita, Kansas), Sunday 9 August 1903, [image 18 of the issue](https://www.loc.gov/resource/sn82014635/1903-08-09/ed-1/?sp=18), Library of Congress
+- **Read from:** photographs, with *The Lowell Sun* of 14 August 1903, printed from the same plates, where the page is damaged
+- **Full text:** [the whole story](../texts/12-ohenry.md), about 3,000 words
 
 A short story by O. Henry (William Sydney Porter, 1862 to 1910) that his bibliographer knew only as a title. Robert McManus, a baseball player out of work, has hired himself out at half pay as a hospital nurse. In the surgical ward he makes friends with a boy of ten, who is to be operated on at three o'clock by a surgeon writing a book on appendicitis.
 

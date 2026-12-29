@@ -1,8 +1,8 @@
 # An Arabic book of body marks, partly from the Sanskrit
 
-**Where:** St Petersburg, National Library of Russia, Evr.-Arab. II 2181, about 39 small pages ([record and pictures](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001613930205171/NLI) in the National Library of Israel's Ktiv)
-**Read from:** the MiDRASH machine transcription (CC BY 4.0). The photographs were not compared.
-**Full text:** [the girls' chapter beside the Sanskrit, and the signs of men](../texts/06-body-marks.md)
+- **Where:** St Petersburg, National Library of Russia, Evr.-Arab. II 2181, about 39 small pages ([record and pictures](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001613930205171/NLI) in the National Library of Israel's Ktiv)
+- **Read from:** the MiDRASH machine transcription (CC BY 4.0). The photographs were not compared.
+- **Full text:** [the girls' chapter beside the Sanskrit, and the signs of men](../texts/06-body-marks.md)
 
 A volume catalogued as "a medical work" holds most of a *Book of Physiognomy* (*Kitab al-firasa*) in Arabic, written in Hebrew letters. It teaches how to read rank, money, children and length of life from the body. Its chapter on girls follows a Sanskrit text verse by verse. The rest keeps close to Indian teaching on the marks of men. The leaves are out of order, and the title page, with any name of author or translator, is lost.
 

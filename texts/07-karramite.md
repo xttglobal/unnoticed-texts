@@ -1,12 +1,9 @@
 # A Karramite book of theology of the eleventh century: decisive passages
 
-**Source:** St Petersburg, National Library of Russia, [Evr.-Arab. II 1224](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001604280205171/NLI), images 5 to 92, and [Evr.-Arab. II 623](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001598780205171/NLI), images 5 to 18 with a stray leaf in images 26 and 27. Images are numbered as in Ktiv, the National Library of Israel's catalogue of Hebrew manuscripts.
-
-**How read:** from the machine transcription of the MiDRASH project (CC BY 4.0). The photographs were not compared. The text is Arabic in Hebrew letters. It is given here in Hebrew letters as it stands. Misread letters are put right only where the sentence leaves no doubt; the changes that matter are listed at the end. Line numbers are those of the transcription.
-
-**Signs:** [ ] supplied, … left out or unread, (?) uncertain. Most images show two facing pages, and some leaves are bound out of order.
-
-**Contents:** [1](#1-what-the-word-body-means) What "body" means · [2](#2-may-god-be-called-a-body) May God be called a body? · [3](#3-the-authors-own-side) The author's own side · [4](#4-six-definitions-of-body) Six definitions · [5](#5-the-everlasting-and-other-bodies) The Everlasting and other bodies · [6](#6-god-above-things) God above things · [7](#7-what-comes-to-be-in-god) What comes to be in God · [8](#8-the-names-of-god) The names of God · [9](#9-the-debate-at-rayy) The debate at Rayy · [10](#10-another-session) Another session
+- **Source:** St Petersburg, National Library of Russia, [Evr.-Arab. II 1224](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001604280205171/NLI), images 5 to 92, and [Evr.-Arab. II 623](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001598780205171/NLI), images 5 to 18 with a stray leaf in images 26 and 27. Images are numbered as in Ktiv, the National Library of Israel's catalogue of Hebrew manuscripts.
+- **Read from:** the machine transcription of the MiDRASH project (CC BY 4.0). The photographs were not compared. The text is Arabic in Hebrew letters. It is given here in Hebrew letters as it stands. Misread letters are put right only where the sentence leaves no doubt; the changes that matter are listed at the end. Line numbers are those of the transcription.
+- **Signs:** [ ] supplied, … left out or unread, (?) uncertain. Most images show two facing pages, and some leaves are bound out of order.
+- **Contents:** [1](#1-what-the-word-body-means) What "body" means · [2](#2-may-god-be-called-a-body) May God be called a body? · [3](#3-the-authors-own-side) The author's own side · [4](#4-six-definitions-of-body) Six definitions · [5](#5-the-everlasting-and-other-bodies) The Everlasting and other bodies · [6](#6-god-above-things) God above things · [7](#7-what-comes-to-be-in-god) What comes to be in God · [8](#8-the-names-of-god) The names of God · [9](#9-the-debate-at-rayy) The debate at Rayy · [10](#10-another-session) Another session
 
 ## 1. What the word "body" means
 

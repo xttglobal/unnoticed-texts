@@ -1,8 +1,8 @@
 # Al-Ya'qubi, *History*: two passages missing from the printed text
 
-**Source:** Munich, Bayerische Staatsbibliothek, Cod.arab. 1265, ff. 144r-145v and 148r-149v, [images 295 to 298 and 303 to 306](https://www.digitale-sammlungen.de/en/view/bsb00118391?page=295).
-**Read from:** the photographs.
-**Print:** M. Th. Houtsma, *Ibn-Wadhih qui dicitur al-Ja'qubi Historiae*, vol. 2 (Leiden 1883).
+- **Source:** Munich, Bayerische Staatsbibliothek, Cod.arab. 1265, ff. 144r-145v and 148r-149v, [images 295 to 298 and 303 to 306](https://www.digitale-sammlungen.de/en/view/bsb00118391?page=295).
+- **Read from:** the photographs.
+- **Print:** M. Th. Houtsma, *Ibn-Wadhih qui dicitur al-Ja'qubi Historiae*, vol. 2 (Leiden 1883).
 
 Signs: **||** the place where print breaks off or starts again; { } supplied, not in the manuscript; [read: ] a correction; (?) doubtful. The number of the image stands in bold. The scribe sets few dots; they are supplied here, with the dots of the final *ta marbuta*. His spelling is kept (حتا, اخرا, الما). Words that he wrote twice are given once, and his own corrections are followed. Names are the weak point of this copy.
 

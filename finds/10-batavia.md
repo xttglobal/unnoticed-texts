@@ -1,8 +1,8 @@
 # The wills of two French soldiers of the *Batavia*, and probably of two more (1628)
 
-**Where:** Amsterdam City Archives, archive 5075 (notaries), inv. 397B, notary Jacob Jacobs, pages [103](https://amsterdam-city-archives.transkribus.eu/document/1937260/pages/103), [99](https://amsterdam-city-archives.transkribus.eu/document/1937260/pages/99), [184](https://amsterdam-city-archives.transkribus.eu/document/1937260/pages/184) and [98](https://amsterdam-city-archives.transkribus.eu/document/1937260/pages/98)
-**Read from:** machine transcription (Amsterdam City Archives)
-**Full text:** [six wills, in French and English](../texts/10-batavia.md)
+- **Where:** Amsterdam City Archives, archive 5075 (notaries), inv. 397B, notary Jacob Jacobs, pages [103](https://amsterdam-city-archives.transkribus.eu/document/1937260/pages/103), [99](https://amsterdam-city-archives.transkribus.eu/document/1937260/pages/99), [184](https://amsterdam-city-archives.transkribus.eu/document/1937260/pages/184) and [98](https://amsterdam-city-archives.transkribus.eu/document/1937260/pages/98)
+- **Read from:** machine transcription (Amsterdam City Archives)
+- **Full text:** [six wills, in French and English](../texts/10-batavia.md)
 
 The Dutch East Indiaman *Batavia* was wrecked off Western Australia in June 1629. On the islands Jeronimus Cornelisz and his followers murdered more than a hundred of the survivors. A party of soldiers under Wiebbe Hayes held out against them. In July Cornelisz sent five of these men a letter, "translated into French", to win them over. They did not come. The commander's journal gives little more than their names. In the wills that four men of these names made in Amsterdam before sailing, they have home towns, parents, children and friends.
 

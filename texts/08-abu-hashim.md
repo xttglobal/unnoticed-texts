@@ -1,12 +1,9 @@
 # Passages by Abu Hashim al-Jubba'i, from a commentary on a lost book of his
 
-**Source:** St Petersburg, National Library of Russia, [Evr.-Arab. I 3097](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001549070205171/NLI), images 5 to 101, with two further copies of parts of the same commentary: [Evr.-Arab. II 2790](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001619580205171/NLI), images 5 to 13, and [Evr.-Arab. I 3124](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001549210205171/NLI). Images are numbered as in Ktiv, the National Library of Israel's catalogue of Hebrew manuscripts.
-
-**How read:** from the machine transcription of the MiDRASH project (CC BY 4.0). The photographs were not compared. The text is Arabic in Hebrew letters and is given here in Hebrew letters as it stands. The transcription is rough. Misread letters are put right where the sentence, a second copy, or the commentator's own repetition of the words leaves no doubt; the changes that matter are listed at the end. Line numbers are those of the transcription.
-
-**Signs:** [ ] supplied, … left out or unread, (?) uncertain. Most images of I 3097 show two facing pages of about 20 lines, and some leaves are bound out of order.
-
-**How the commentary is built:** it quotes a section of the book, opening with "Section. Then he said, God have mercy on him" (*fasl. thumma qala*), and then explains it, opening with "Know that" (*i'lam anna*). Eighteen such openings can be made out in I 3097. Seventeen of the quotations can be read in whole or in part and are numbered 1 to 17. One (image 30) is too damaged. The first, on image 12, does not begin the book.
+- **Source:** St Petersburg, National Library of Russia, [Evr.-Arab. I 3097](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001549070205171/NLI), images 5 to 101, with two further copies of parts of the same commentary: [Evr.-Arab. II 2790](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001619580205171/NLI), images 5 to 13, and [Evr.-Arab. I 3124](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001549210205171/NLI). Images are numbered as in Ktiv, the National Library of Israel's catalogue of Hebrew manuscripts.
+- **Read from:** the machine transcription of the MiDRASH project (CC BY 4.0). The photographs were not compared. The text is Arabic in Hebrew letters and is given here in Hebrew letters as it stands. The transcription is rough. Misread letters are put right where the sentence, a second copy, or the commentator's own repetition of the words leaves no doubt; the changes that matter are listed at the end. Line numbers are those of the transcription.
+- **Signs:** [ ] supplied, … left out or unread, (?) uncertain. Most images of I 3097 show two facing pages of about 20 lines, and some leaves are bound out of order.
+- **How the commentary is built:** it quotes a section of the book, opening with "Section. Then he said, God have mercy on him" (*fasl. thumma qala*), and then explains it, opening with "Know that" (*i'lam anna*). Eighteen such openings can be made out in I 3097. Seventeen of the quotations can be read in whole or in part and are numbered 1 to 17. One (image 30) is too damaged. The first, on image 12, does not begin the book.
 
 "He" is nearly always a person who has reached the age of reason and is thinking his way to God for the first time.
 

@@ -1,8 +1,8 @@
 # Leaves very probably from al-Hamdani's *Secrets of Wisdom*
 
-**Where:** Cambridge University Library, [T-S Ar. 29.46](https://cudl.lib.cam.ac.uk/view/MS-TS-AR-00029-00046) and [29.157](https://cudl.lib.cam.ac.uk/view/MS-TS-AR-00029-00157), probably also T-S Ar. 29.44 and T-S NS 307.27; St Petersburg, National Library of Russia, [Evr.-Arab. II 2154](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990000893300205171/NLI)
-**Read from:** the MiDRASH machine transcription (CC BY 4.0). The title of chapter four and a few other lines of the Cambridge leaves were checked on the photographs; the photographs of the St Petersburg pages were not compared.
-**Full text:** [the passages that read securely](../texts/05-hamdani.md)
+- **Where:** Cambridge University Library, [T-S Ar. 29.46](https://cudl.lib.cam.ac.uk/view/MS-TS-AR-00029-00046) and [29.157](https://cudl.lib.cam.ac.uk/view/MS-TS-AR-00029-00157), probably also T-S Ar. 29.44 and T-S NS 307.27; St Petersburg, National Library of Russia, [Evr.-Arab. II 2154](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990000893300205171/NLI)
+- **Read from:** the MiDRASH machine transcription (CC BY 4.0). The title of chapter four and a few other lines of the Cambridge leaves were checked on the photographs; the photographs of the St Petersburg pages were not compared.
+- **Full text:** [the passages that read securely](../texts/05-hamdani.md)
 
 Al-Hasan ibn Ahmad al-Hamdani of San'a (born 893, died about 945 or later) was a scholar of early Yemen. His *Sara'ir al-hikma* ("Secrets of Wisdom") set out astronomy and the physics behind astrology in thirty treatises. One, the tenth, is in print. About 27 pages of Arabic in Hebrew letters, now in two cities, are very probably from this work and, to judge by their subjects, not from the printed treatise. They ask what heat is, why the sun warms, and how the planets can act on us at all. No leaf names the author.
 

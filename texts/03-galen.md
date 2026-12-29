@@ -1,7 +1,7 @@
 # Summaries of Galen: the Greek text of the Munich and Vatican copies
 
-**Source:** M = Munich, Bayerische Staatsbibliothek, [Cod.graec. 529](https://www.digitale-sammlungen.de/en/view/bsb00109246), ff. 1-19, 14th century. V = Vatican, [Reg.gr. 181](https://digi.vatlib.it/view/MSS_Reg.gr.181), ff. 295r-324v, dated 1364.
-**Read from:** photographs; no palaeographer has checked the reading. Sections that stand in only one copy are less certain than the rest. This is a working text and not a critical edition: where the copies differ the reading that gives better sense is printed, without the other.
+- **Source:** M = Munich, Bayerische Staatsbibliothek, [Cod.graec. 529](https://www.digitale-sammlungen.de/en/view/bsb00109246), ff. 1-19, 14th century. V = Vatican, [Reg.gr. 181](https://digi.vatlib.it/view/MSS_Reg.gr.181), ff. 295r-324v, dated 1364.
+- **Read from:** photographs; no palaeographer has checked the reading. Sections that stand in only one copy are less certain than the rest. This is a working text and not a critical edition: where the copies differ the reading that gives better sense is printed, without the other.
 
 Signs: [ ] letters lost or faded, supplied; < > words missing in the copies, supplied; { } words struck out in the manuscript; [...] or [..] not read; (?) doubtful; (sic) so in the manuscript; (cod. ) what the manuscript has where the text is corrected; (l. ) or (read: ) a correction. Accents, punctuation and spelling are made regular.
 
@@ -123,7 +123,7 @@ Those bitten by a mad dog are treated like those bitten by other beasts, from ou
 
 **19.** Φλεγμονῆς ἰάματα· ὀφθαλμῶν μὲν κολλούριον, ὤτων δὲ ὀξυρόδινον, γαργαρεῶνος δὲ τὸ διὰ μόρων, σκέλους δὲ καταπλάσματα καὶ ἐπιβροχὴ ἐξ ἐλαίου καὶ ὕδατος θερμοῦ.
 
-Cures of inflammation: for the eyes salve, for the ears vinegar with rose oil, for the uvula the mulberry drug, for the leg plasters, <for the belly> bathing with oil and hot water.
+Cures of inflammation: for the eyes salve, for the ears vinegar with rose oil, for the uvula the mulberry drug, for the leg plasters, \<for the belly> bathing with oil and hot water.
 
 <sub>M 2r. V 309v; text of M. Arabic photo 13 right.</sub>
 
@@ -433,7 +433,7 @@ Of what befalls the body some things dry, as motion, waking, emptying, want of f
 
 **70.** Τοῦ παρὰ τὴν διάπλασιν <νοσήματος> πέντε εἰσὶν εἴδη ἤτοι διαφοραί· τὸ παρὰ τὸ σχῆμα, τὸ παρὰ τὴν στενότητα τοῦ πόρου, τὸ παρὰ τ[ὴν] εὐρύτητα τοῦ πόρου, τὸ παρὰ τὴν τραχύτητα, τὸ παρὰ τὴν λειότητα.
 
-Of <disease> of conformation there are five kinds: of shape, of narrowness of the passage, of its width, of roughness, of smoothness.
+Of \<disease> of conformation there are five kinds: of shape, of narrowness of the passage, of its width, of roughness, of smoothness.
 
 <sub>M 3r. V 320v; text of M.</sub>
 
@@ -451,7 +451,7 @@ Obstruction comes from thick and sticky humours, and is treated by what cuts and
 
 **73.** Ἡ δυσκρασία ἢ ἐν ἅπασι τοῖς ὁμοιομερέσιν, ὡς ἐπὶ τῶν ἐλεφαντιώντων, <ἢ ἔν τισιν, ὡς ἐπὶ> τῶν κεφαλαλγικῶν.
 
-Bad mixture is either in all the uniform parts, as in elephantiasis, <or in some, as in> headaches.
+Bad mixture is either in all the uniform parts, as in elephantiasis, \<or in some, as in> headaches.
 
 <sub>M 2r. Arabic photo 30 right.</sub>
 
@@ -1069,13 +1069,13 @@ And the hot is either by bare quality: and if it is about the whole body it is c
 
 **174.** Τῶν ἐν ἡμῖν μορίων τὰ μὲν ἐνέργειαν παρέχεται, ὡς τὸ ἧπαρ τὴν ἐξαιμάτωσιν, διὸ βλαβὲν νόσημα ἐπιτελεῖ, τὰ δὲ χρείαν, ὡς ὁ ἐπίπλους· ἐπικείμενος γὰρ τῷ ἥπατι φυλάττει τὴν τούτου θερμασίαν, καὶ χρείαν τούτῳ παρέχει, διὸ βλαβεὶς νοσήματος αἴτιος γίνεται, τὰ δὲ χρείαν καὶ ἐνέργειαν, ὡς <ὁ γαργαρεών> (M ὡς ὀργανικά, V ὀργανικὰ ὄντα, ὡς ἡ γλῶσσα)· ἐνέργειαν μέν, τὸ φωνεῖν, τὸ γὰρ πνεῦμα πλήττει, χρείαν δὲ παρέχεται τῷ πνεύμονι· ἡ γὰρ φύσις πρόβολον αὐτὸν ἐποίησε ἵνα κολάζῃ τὴν ἄκραν ψῦξιν τοῦ πνεύματος τῷ χειμῶνι.
 
-Of our parts some have an activity, as the liver the making of blood, and so when harmed it brings disease; some a use, as the omentum, which lies on the liver and keeps its warmth, and so when harmed is a cause of disease; some both a use and an activity, as <the uvula> (M "as organic", V "being organic, as the tongue"; the uvula is in the Arabic): an activity, the voice, for it strikes the breath; a use, which it gives to the lung, for nature made it a screen to temper the extreme cold of the air in winter.
+Of our parts some have an activity, as the liver the making of blood, and so when harmed it brings disease; some a use, as the omentum, which lies on the liver and keeps its warmth, and so when harmed is a cause of disease; some both a use and an activity, as \<the uvula> (M "as organic", V "being organic, as the tongue"; the uvula is in the Arabic): an activity, the voice, for it strikes the breath; a use, which it gives to the lung, for nature made it a screen to temper the extreme cold of the air in winter.
 
 <sub>M 8r. V 320v; text of V. Arabic photo 218 left.</sub>
 
 **175.** <Λύσις συνεχείας> ἐν τοῖς ὁμοιομερέσιν, ἐὰν μὲν ἐν ὀστῷ γένηται διάστασις, καλεῖται κάταγμα, ἐὰν δὲ ἐν σαρκί, ἕλκος, ἐὰν δὲ ἐν [τῷ μυ]ῒ ἢ ἐν τῷ νεύρῳ, ῥῆγμα, εἰ δὲ ἐν τῷ σαρκώδει, σπάσμα.
 
-<Loosening of continuity> in the uniform parts: in bone it is called fracture, in flesh wound, in the muscle or nerve rupture, in the fleshy part tear.
+\<Loosening of continuity> in the uniform parts: in bone it is called fracture, in flesh wound, in the muscle or nerve rupture, in the fleshy part tear.
 
 <sub>M 8r. V 310r; text of M.</sub>
 
@@ -1295,7 +1295,7 @@ The hard pulse comes by chill, as in those who drink cold water or swim in it; b
 
 **211.** Ποῦ ἐστιν ὁ λίθος σημεῖα ταῦτα· εἰ μὲν περὶ λαγόνας τάσις γίνεται, ἐν νεφροῖς ἐστὶν ὁ λίθος, καὶ [οὐ] χρὴ λιθοτομεῖν· εἰ δὲ κνησμοὶ ἐν κύστει, ἐν ταύτῃ ἐστὶν ὁ λίθος, καὶ χρὴ λιθοτομεῖν.
 
-Where the stone is, these are the signs: if there is tension about the flanks, the stone is in the kidneys, and one must <not> cut for it; if there is itching in the bladder, the stone is there, and one must cut.
+Where the stone is, these are the signs: if there is tension about the flanks, the stone is in the kidneys, and one must \<not> cut for it; if there is itching in the bladder, the stone is there, and one must cut.
 
 <sub>M 11v. V 311v; text of V.</sub>
 
@@ -1379,7 +1379,7 @@ Three cartilages of the larynx: shield-shaped, ladle-shaped, nameless.
 
 **225.** Γίνεται ἀφων[ία] διὰ διακοπὴν τῶν νεύρων ἢ τῶν παλινδρομού[ντων] ἢ τῶν παρακειμένων ταῖς ἀρτηρίαις· γίνεται καὶ διὰ παρουσίαν μ[οχ]θηρῶν χυμῶν ἢ τῶν ἀνοιγόντων ἢ τῶν συστελλόντων <μυῶν>.
 
-Loss of voice comes by cutting of the nerves, whether the recurrent or those beside the arteries, and by presence of bad humours in the opening or closing <muscles>.
+Loss of voice comes by cutting of the nerves, whether the recurrent or those beside the arteries, and by presence of bad humours in the opening or closing \<muscles>.
 
 <sub>M 12v. V 312v; text of M.</sub>
 
@@ -1415,7 +1415,7 @@ Numbness (*narke*) comes by pressure, or by cold, or by the animal *narke* (the 
 
 **231.** Ὁ σφυγματώδης πόνος τρία ἀπαιτεῖ· διάθεσιν φλεγμονώδη, αἰσθητικὸν μόριον, <ἀρτηρίαν (?) ἐγγὺς τῶν (?)> αἰσθητικῶν μορίων. τὸ αἰσθητικὸν μόριον αὖθις ἀπαιτεῖ ποτὲ μὲν ταυτότητα, ὡς ὅταν πρωτοπαθῇ, ποτὲ δὲ κοινωνίαν, ὡς ὅταν συμπάσχῃ.
 
-Throbbing pain needs three things: an inflamed state, a sensitive part, <an artery near> the sensitive parts. The sensitive part is needed now as the same part, when it suffers first, now as neighbour, when it suffers along.
+Throbbing pain needs three things: an inflamed state, a sensitive part, \<an artery near> the sensitive parts. The sensitive part is needed now as the same part, when it suffers first, now as neighbour, when it suffers along.
 
 <sub>M 13r.</sub>
 
@@ -1691,7 +1691,7 @@ Of eye affections some are plain, as pterygium, wide pupil, scar; some not, as b
 
 **277.** Τῆς φρενίτιδος τρεῖς εἰσι διαφοραί· ἢ γὰρ μόνον τὸ φανταστικὸν βλάπτεται, ἢ μόνον τὸ λογιστικόν, οὗ σημεῖον τὸ μὴ φρονεῖν τὸ δέον, <ἐκείνου δὲ> τὸ καρφολογεῖν, τὸ κροκυδίζειν, ἢ ἄμφω, ὧν σημεῖον τό τε κροκυδίζειν καὶ μὴ φρονεῖν.
 
-Of phrenitis there are three kinds: either only the imagination is harmed, or only the reasoning, whose sign is not to think as one should, <and of the former> to pick at straws and pluck at wool; or both, whose sign is both to pluck at wool and to be out of one's mind.
+Of phrenitis there are three kinds: either only the imagination is harmed, or only the reasoning, whose sign is not to think as one should, \<and of the former> to pick at straws and pluck at wool; or both, whose sign is both to pluck at wool and to be out of one's mind.
 
 <sub>M 16r. V 307v; text of V.</sub>
 
@@ -2419,7 +2419,7 @@ What forbids the giving of cold water is rawness of the humours, rotting, inflam
 
 **395.** Τὸ ὕδωρ δυσανάδοτον ὡς παχυμερές, ἐμποδίζον τὴν πέψιν ὡς ψυχρόν, <οὐ> τρέφει ὡς ἄποιον (?), οὐ λεπτύνει τοὺς χυμούς, διὰ τὸ εἶναι αὐτὸ παχυμερές.
 
-Water is taken up with difficulty, being coarse; it hinders digestion, being cold; it does <not> feed, being without quality (?); it does not thin the humours, because it is itself coarse.
+Water is taken up with difficulty, being coarse; it hinders digestion, being cold; it does \<not> feed, being without quality (?); it does not thin the humours, because it is itself coarse.
 
 <sub>V 323v.</sub>
 

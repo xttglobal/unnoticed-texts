@@ -1,8 +1,8 @@
 # Two Greek copies of the Alexandrian summaries of Galen, in a short form
 
-**Where:** Munich, Bayerische Staatsbibliothek, [Cod.graec. 529](https://www.digitale-sammlungen.de/en/view/bsb00109246), ff. 1-19; Vatican Library, [Reg.gr. 181](https://digi.vatlib.it/view/MSS_Reg.gr.181), ff. 295r-324v
-**Read from:** photographs
-**Full text:** [all sections, with English](../texts/03-galen.md)
+- **Where:** Munich, Bayerische Staatsbibliothek, [Cod.graec. 529](https://www.digitale-sammlungen.de/en/view/bsb00109246), ff. 1-19; Vatican Library, [Reg.gr. 181](https://digi.vatlib.it/view/MSS_Reg.gr.181), ff. 295r-324v
+- **Read from:** photographs
+- **Full text:** [all sections, with English](../texts/03-galen.md)
 
 In the sixth and seventh centuries the medical school of Alexandria taught from sixteen books of Galen, and boiled them down into summaries that divide each subject into its kinds. Arabic doctors learned from these, and the summaries are known chiefly in Arabic. Two Greek manuscripts of the fourteenth century, neither of which names the work, hold one collection of about 400 short sections that follows them.
 

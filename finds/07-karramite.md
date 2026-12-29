@@ -1,8 +1,8 @@
 # A Karramite book of theology of the eleventh century, incomplete
 
-**Where:** St Petersburg, National Library of Russia, [Evr.-Arab. II 1224](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001604280205171/NLI), images 5 to 92, and [Evr.-Arab. II 623](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001598780205171/NLI), images 5 to 18, 26 and 27 (records and pictures in the National Library of Israel's Ktiv)
-**Read from:** the MiDRASH machine transcription (CC BY 4.0). The photographs were not compared.
-**Full text:** [decisive passages](../texts/07-karramite.md)
+- **Where:** St Petersburg, National Library of Russia, [Evr.-Arab. II 1224](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001604280205171/NLI), images 5 to 92, and [Evr.-Arab. II 623](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001598780205171/NLI), images 5 to 18, 26 and 27 (records and pictures in the National Library of Israel's Ktiv)
+- **Read from:** the MiDRASH machine transcription (CC BY 4.0). The photographs were not compared.
+- **Full text:** [decisive passages](../texts/07-karramite.md)
 
 The Karramites were a Muslim school of eastern Iran, founded by Muhammad ibn Karram (died 869). What they taught about God is known almost wholly from opponents, who reported that they made God a body. This is a book by one of them, in Arabic copied in Hebrew letters. Its beginning, its end and its author's name are lost. It shows the school divided over the word "body" and says what the author means by it.
 

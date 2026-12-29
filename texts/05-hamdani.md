@@ -1,8 +1,9 @@
 # Al-Hamdani, *Sara'ir al-hikma*: the leaves in Hebrew letters
 
-**Source:** Cambridge University Library, T-S Ar. 29.46, 29.157, 29.44 and T-S NS 307.27; St Petersburg, National Library of Russia, Evr.-Arab. II 2154. Image numbers are those of the Ktiv records; most pictures show two pages.
-**How it was read:** from the MiDRASH machine transcription (CC BY 4.0), whose raw text is there for comparison. Lines marked † were checked on the photograph. The photographs of the St Petersburg pages were not compared.
-**Signs:** [ ] letters or words corrected or supplied; ... unread or left out; (?) doubtful. The planets are written as small drawn signs; they appear here as [Sun], [Mercury]. The scribe seldom marks the letters that Hebrew lacks: ד may be *d* or *dh*, ט *t* or *z*, צ *s* or *d*, ג *j* or *gh*.
+- **Source:** Cambridge University Library, T-S Ar. 29.46, 29.157, 29.44 and T-S NS 307.27; St Petersburg, National Library of Russia, Evr.-Arab. II 2154. Image numbers are those of the Ktiv records; most pictures show two pages.
+- **Read from:** the MiDRASH machine transcription (CC BY 4.0), whose raw text is there for comparison. Lines marked † were checked on the photograph. The photographs of the St Petersburg pages were not compared.
+- **Signs:** [ ] letters or words corrected or supplied; ... unread or left out; (?) doubtful. The planets are written as small drawn signs; they appear here as [Sun], [Mercury]. The scribe seldom marks the letters that Hebrew lacks: ד may be *d* or *dh*, ט *t* or *z*, צ *s* or *d*, ג *j* or *gh*.
+
 These are the passages that read securely, about a quarter of the whole. About the find: [05-hamdani](../finds/05-hamdani.md).
 
 ## 1. The chapters of section six (T-S Ar. 29.46, images 3 and 4)

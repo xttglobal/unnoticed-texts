@@ -1,8 +1,8 @@
 # A third manuscript of al-Ya'qubi's *History*, with two passages missing from print
 
-**Where:** Munich, Bayerische Staatsbibliothek, [Cod.arab. 1265](https://www.digitale-sammlungen.de/en/view/bsb00118391?page=9), 149 leaves. The text begins on image 9; the two passages are on images 295 to 298 and 303 to 306.
-**Read from:** photographs
-**Full text:** [the two passages, with English](../texts/01-yaqubi.md)
+- **Where:** Munich, Bayerische Staatsbibliothek, [Cod.arab. 1265](https://www.digitale-sammlungen.de/en/view/bsb00118391?page=9), 149 leaves. The text begins on image 9; the two passages are on images 295 to 298 and 303 to 306.
+- **Read from:** photographs
+- **Full text:** [the two passages, with English](../texts/01-yaqubi.md)
 
 Al-Ya'qubi, a historian and geographer of the ninth century, wrote one of the oldest surviving histories of the world in Arabic. It is printed from a single manuscript, in Cambridge. A second is in Manchester. The Munich volume is catalogued as a short history of the caliphs by an anonymous author. It is the last part of al-Ya'qubi's *History*, from about 681 to 867, without beginning or end. In each of two places, both in the years 865 to 867, it has about 630 words where the printed text has a gap. The author was alive in those years.
 

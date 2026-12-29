@@ -1,8 +1,8 @@
 # Nine lines from the missing part of a letter by Kepler, 1607
 
-**Where:** Washington, Smithsonian Libraries, Dibner Library, MSS 000782 A, "Johannes Kepler papers", foot of [image n3](https://archive.org/details/johanneskeplerp00kepl/page/n3/mode/1up)
-**Read from:** photographs
-**Full text:** below
+- **Where:** Washington, Smithsonian Libraries, Dibner Library, MSS 000782 A, "Johannes Kepler papers", foot of [image n3](https://archive.org/details/johanneskeplerp00kepl/page/n3/mode/1up)
+- **Read from:** photographs
+- **Full text:** below
 
 In July 1607 the astronomer Johannes Kepler wrote from Prague to Sethus Calvisius, musician and chronologer in Leipzig. The letter had two parts, on ancient dates and on musical harmony. Kepler printed the first in his *Eclogae chronicae* (1615). The standard edition says that the second no longer survives. Its first nine lines close two leaves in Washington that are catalogued as excerpts from the printed book. They set out in figures an idea central to his *Harmony of the World* (1619), that the angles between planets divide the circle as the consonances of music divide a string.
 

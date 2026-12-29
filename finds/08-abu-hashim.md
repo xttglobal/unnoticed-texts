@@ -1,8 +1,8 @@
 # Seventeen passages from a lost book by Abu Hashim al-Jubba'i (died 933)
 
-**Where:** St Petersburg, National Library of Russia, [Evr.-Arab. I 3097](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001549070205171/NLI), images 5 to 101; second copies of parts in [Evr.-Arab. II 2790](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001619580205171/NLI), images 5 to 13, and [Evr.-Arab. I 3124](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001549210205171/NLI) (records and pictures in the National Library of Israel's Ktiv)
-**Read from:** the MiDRASH machine transcription (CC BY 4.0). The photographs were not compared.
-**Full text:** [the passages](../texts/08-abu-hashim.md)
+- **Where:** St Petersburg, National Library of Russia, [Evr.-Arab. I 3097](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001549070205171/NLI), images 5 to 101; second copies of parts in [Evr.-Arab. II 2790](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001619580205171/NLI), images 5 to 13, and [Evr.-Arab. I 3124](https://www.nli.org.il/en/manuscripts/NNL_ALEPH990001549210205171/NLI) (records and pictures in the National Library of Israel's Ktiv)
+- **Read from:** the MiDRASH machine transcription (CC BY 4.0). The photographs were not compared.
+- **Full text:** [the passages](../texts/08-abu-hashim.md)
 
 Abu Hashim founded the leading branch of the Mu'tazila, the rationalist school of Islamic theology. None of his books is known to survive whole. His views are known from later authors who report them. Three manuscripts, in Arabic written in Hebrew letters, hold parts of a commentary on one of his books. The commentator quotes the book section by section before he explains it. Seventeen of these quotations can be read in whole or in part. Their subject is how a person who has just reached the age of reason comes to know God, and in what order.
 
