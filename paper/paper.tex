@@ -1,0 +1,277 @@
+\documentclass[11pt]{amsart}
+\usepackage{fontspec}
+\setmainfont{CharisSIL}[Extension=.ttf,UprightFont=*-Regular,BoldFont=*-Bold,ItalicFont=*-Italic,BoldItalicFont=*-BoldItalic]
+% Built with Tectonic. Noto Naskh Arabic must be installed; the other fonts come with TeX Live.
+\newfontfamily\arabicfont{Noto Naskh Arabic}[Script=Arabic,Scale=1.02]
+\newfontfamily\hebrewfont{FreeSerif.otf}[Script=Hebrew,Scale=1.08]
+\newfontfamily\greekfont{GFSDidot.otf}[Scale=1.0]
+\usepackage[a4paper,margin=27mm]{geometry}
+\usepackage{array,booktabs,tabularx,graphicx,needspace,float}
+\usepackage[font=small,labelfont=bf,skip=6pt,justification=raggedright,singlelinecheck=false]{caption}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Finding unnoticed texts in digitised archives with AI},pdfauthor={Julius Chandler}}
+\TeXXeTstate=1
+\newcommand{\rtl}[2]{{\leftskip=0pt plus 1fil\rightskip=0pt\parfillskip=0pt\parindent=0pt\noindent\beginR#1\linespread{1.12}\selectfont #2\endR\par}}
+\newcommand{\ar}[1]{\rtl{\arabicfont}{#1}}
+\newcommand{\heb}[1]{\rtl{\hebrewfont}{#1}}
+% dots over Hebrew letters, which FreeSerif misplaces
+\newcommand{\dotted}[2]{\leavevmode\hbox{\hebrewfont\setbox0=\hbox{#2}\hbox to 0pt{\hbox to \wd0{\hss\raise.60ex\hbox{#1}\hss}\hss}\box0}}
+\newcommand{\dd}[1]{\dotted{\char"00A8}{#1}}
+\newcommand{\sd}[1]{\dotted{\char"02D9}{#1}}
+\newcommand{\gr}[1]{{\greekfont #1}}
+\newenvironment{passage}{\par\addvspace{7pt}\begin{list}{}{\leftmargin=1.6em\rightmargin=1.6em\topsep=0pt\partopsep=0pt\parsep=0pt\itemsep=0pt\listparindent=0pt}\item[]\small}{\end{list}\addvspace{7pt}}
+\newcommand{\tr}[1]{\par\vspace{3pt}\noindent\textit{#1}}
+\newcounter{find}
+\newcommand{\find}[2]{\par\Needspace{7\baselineskip}\addvspace{15pt}\refstepcounter{find}\noindent\textbf{\thefind.\enspace #1}\par\nopagebreak\vspace{1pt}\noindent{\small #2}\par\nopagebreak\vspace{4pt}\noindent\ignorespaces}
+\newcommand{\group}[1]{\par\Needspace{9\baselineskip}\addvspace{20pt}\begin{center}\textit{#1}\end{center}\nopagebreak}
+\setlength{\emergencystretch}{1.5em}
+\renewcommand{\arraystretch}{1.14}
+\raggedbottom
+\begin{document}
+\title{Finding unnoticed texts in digitised archives with AI}
+\author{Julius Chandler}
+\address{XTT, Dubai, United Arab Emirates}
+\email{contact@xtt.com}
+\urladdr{https://orcid.org/0009-0002-4023-0380}
+\renewcommand{\urladdrname}{{\itshape ORCID}}
+\thanks{The identifications, transcriptions and translations in this paper were produced by AI systems in research directed by the author at~XTT}
+\date{29 December 2026}
+\keywords{digitised archives, manuscripts, machine transcription, artificial intelligence, Cairo Geniza, Judaeo-Arabic}
+
+\begin{abstract}
+Machines have begun to turn photographs of manuscripts and archives into text that few people have read. Over three days in December 2026 we used an AI system to look through such collections for texts that, as far as we could find, nobody had recognised for what they are. We present twelve. Among them are a third manuscript of al-Ya'qubi's \emph{History}, with two passages missing from the printed text; nine lines of a letter by Kepler that its editors give as lost; letters by Captain Kidd; a theology from the Karramite school, whose teaching about God is known almost wholly from opponents; and a story by O. Henry that his bibliographer could not find. All twelve came from page images, nine of them through machine transcriptions made by other projects, and none was found in text that scholars had typed or printed. Of 111 identifications that we then tried to refute, 48 held, 36 proved smaller than claimed, 23 stayed undecided and 4 were already known. Each text is given with a link to its source and, where needed, a translation. No specialist has yet confirmed any of them.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+Libraries have photographed their collections faster than anyone can read them. A catalogue often gives a manuscript a single line: ``history of the caliphs'', ``a medical work'', ``a work on astronomy''. Where that line is vague or wrong, a text can be public and still unnoticed. Until recently such a page could be searched only after a scholar had read it and typed it out. Machines now turn photographs into rough text on a large scale: MiDRASH has done so for manuscripts in Hebrew letters \cite{midrash}, GLOBALISE for the papers of the Dutch East India Company \cite{globalise}. Few people have read the result.
+
+AI has already helped to identify single works. In 2023 an anonymous play in Madrid, \emph{La francesa Laura}, was attributed to Lope de Vega, first by a computer's comparison of style and then by traditional means \cite{laura}. In November 2026 a historian reported an AI model's proposal for the artist of an unsigned sketchbook of 1808 at Yale \cite{yale}. This paper asks what turns up when an AI system looks across many languages and collections at once, and how much of it survives a check. Over three days in December 2026 we used Claude (Anthropic) to look for texts that had not been recognised for what they are.
+
+Section~\ref{sec:texts} presents the twelve that we thought most important, each with a passage from the source, the grounds for the identification and, for most, what could still change it. Sections~\ref{sec:where} and~\ref{sec:checks} say where they lay and how such identifications stand up when one tries to refute them. The full texts, with translations and a link to every page, are at \url{https://github.com/xttglobal/unnoticed-texts}. The search procedure is not described; each identification can be checked without it, by opening the page.
+
+\Needspace{16\baselineskip}
+\section{Twelve texts}\label{sec:texts}
+
+\group{A history, a letter and a medical course}
+
+\find{Al-Ya'qubi's \emph{History}: a third manuscript, with two passages missing from print}{Munich, Bayerische Staatsbibliothek, Cod.arab.~1265. Read from photographs.}
+Al-Ya'qubi wrote one of the oldest surviving histories of the world in Arabic, in the ninth century. It is printed from a single manuscript, in Cambridge \cite{houtsma}; a second, in Manchester, is said to have the same gaps \cite{anthony}. The Munich volume is catalogued as a history of the caliphs by an anonymous author. It is the last part of al-Ya'qubi's book, from about 681 to 867. In each of two places, both in the years 865 to 867, when he was alive, it has some 630 words where the printed text breaks off.
+
+The printed text says that a certain Safwan had risen in Diyar Mudar, in northern Mesopotamia, ``as we told'', and has told nothing of the kind. Munich tells it (Figure~\ref{fig:yaqubi}):
+\begin{passage}
+\ar{ووثب بديار مضر رجلا من عقيل يقال له صفوان فلم يزل يغلب على كورة كورة حتا صار الى الرقة فحاربه عامل الرقة وهو ينزل الرافقة فحصرهم حتا قتلهم جوعا}
+\tr{In Diyar Mudar there rose a man of 'Uqayl called Safwan. He went on taking district after district until he came to al-Raqqa. The governor of al-Raqqa, who lived in al-Rafiqa, fought him. He [Safwan] besieged them until he had starved them to death.}
+\end{passage}
+\noindent The English translation of 2018 \cite{yaqubi2018}, which we have not seen, also used the Manchester manuscript. If that manuscript has the two passages, Munich is a second witness to them.
+
+\begin{figure}[H]
+\includegraphics[width=\textwidth]{figures/yaqubi.jpg}
+\caption{Munich, Cod.arab.~1265, image 297: the rising of Safwan, whose name is in the second full line. The printed \emph{History} refers to this passage and lacks it. Photograph: Bayerische Staatsbibliothek, public domain.}\label{fig:yaqubi}
+\end{figure}
+
+\find{Nine lines from the lost part of a letter by Kepler, 1607}{Washington, Smithsonian Libraries, Dibner Library, MSS 000782~A. Read from photographs.}
+In July 1607 Johannes Kepler wrote from Prague to Sethus Calvisius, musician and chronologer in Leipzig, about ancient dates and about harmony. He printed the part on dates in 1615. Of the other, the standard edition says: ``Leider ist dieser Teil nicht mehr erhalten'', unfortunately this part no longer survives \cite[XVI, p.~414]{kgw}. Two leaves in Washington, catalogued as excerpts from the printed book, are part of the letter, as sent or in draft, and close with the first nine lines of the missing part (Figure~\ref{fig:kepler}):
+\begin{passage}
+De Consonantijs, id est quod dicis: mentem meam plane non percepisti. Putavi me clare loqui. Circulum ab uno signo per 7 aspectus divide \dots\ Itaque partes erunt 60. 72. 90. 120. 135. 144. 180. qualium totus circulus 360. \dots\ Si sic et chordam diviseris, prodeunt omnes Rationes consonantiarum
+\tr{On the consonances, it is as you say: you have not grasped my meaning at all. I thought I had spoken clearly. Divide the circle, starting from one sign, by the seven aspects \dots\ So the parts will be 60, 72, 90, 120, 135, 144, 180, where the whole circle is 360. \dots\ If you divide a string in the same way, all the ratios of the consonances come out.}
+\end{passage}
+\noindent That the angles between planets divide the circle as the consonances divide a string is an idea central to his \emph{Harmony of the World} (1619). A leaf in Stuttgart, known to be the start of the letter, announces the first word of its next page as ``exagge-''; one of the Washington leaves begins ``exaggerat''. Calvisius's answer of August argues with the same places on the circle \cite[XVI, no.~442]{kgw}. The edition's catalogue of manuscripts lists the leaves but gives only their part on dates \cite[XXII, pp.~695, 701]{kgw}.
+
+\begin{figure}[H]
+\centering\includegraphics[width=.86\textwidth]{figures/kepler.jpg}
+\caption{The end of the Washington leaves. Kepler addresses Calvisius by name in the first full line (``Ego mi Calvisi''). ``De Consonantijs'' opens the part that was given as lost. Photograph: Smithsonian Libraries, public domain.}\label{fig:kepler}
+\end{figure}
+
+\find{Two Greek copies of the Alexandrian summaries of Galen, in a short form}{Munich, Bayerische Staatsbibliothek, Cod.graec.~529, ff.~1--19; Vatican Library, Reg.gr.~181, ff.~295r--324v. Read from photographs.}
+In the sixth and seventh centuries the medical school of Alexandria boiled sixteen books of Galen down into summaries that divide each subject into its kinds. They are known chiefly in Arabic. Two Greek manuscripts of the fourteenth century hold one collection of about 400 short sections that follows them. The catalogues call the first a small medical work without beginning or end, and the second extracts from Galen ``in no order'' \cite{hardt,stevenson}. On the hidden:
+\begin{passage}
+\gr{Τοῦ ἀδήλου τὸ μὲν φυσικόν, οἷον θεός, νοῦς, ψυχή, φύσις· τὸ δὲ τὴν αἴσθησιν διαφεύγει, ἢ δι' ἀλλοτριότητα αἰσθήσεως, ὡς ὁ ψόφος τῆς γεύσεως, ἢ διὰ κάλυψιν, ὡς ὁ ἐν βυθῷ λίθος.}
+\tr{Of the hidden, one kind is so by nature, as God, mind, soul, nature; another escapes the sense, either because it is foreign to that sense, as sound to taste, or because it is covered, as the stone in the deep.}
+\end{passage}
+\noindent An Arabic manuscript of the summaries in Istanbul has the same four names, the sound ``not plain to taste'' and ``a stone at the bottom of the sea''. Of 193 Munich sections compared with it, 177 are there, 120 of them as the same sentence. The Greek is much shorter than the Arabic and may have been cut down from fuller summaries or taken from lectures in the same school. Other Greek of this kind is in print, from Vienna and Naples. The index of manuscripts in O.~Overwien's book of 2019 \cite{overwien}, not seen, would show whether these two copies were known.
+
+
+\group{Arabic books in Hebrew letters}
+
+\noindent Jews of the medieval Near East copied Arabic books, Muslim ones among them, in Hebrew script. Works lost in Arabic script can survive in this form.
+
+\find{The surviving ``lost book'' of al-Hallaj is the preface of another}{St Petersburg, National Library of Russia, Evr.-Arab.~I~4885, fols.~48a--49a. Read from a printed photograph and the MiDRASH transcription.}
+Al-Hallaj, the mystic put to death in Baghdad in 922, wrote a \emph{Kitab al-Sayhur}, which is lost. Three small pages carry his name and a title that has been read as this one, and have been printed as its opening \cite{massignon,fenton,basharin}. They are the preface, shortened, of the \emph{Minhaj al-'abidin}, a guide to the devout life that goes under the name of al-Ghazali (died 1111). Of the manuscript's 214 words, 197 stand in the same order in a modern printing of the \emph{Minhaj}. The manuscript leaves out the verses of the Quran, the sayings of the Prophet and some other phrases.
+\begin{passage}
+\heb{אעלמוא אכואני אסעדכם אללה ואיאנא במר\sd{צ}אתה אן אלעבאדה תמר\dd{ה} אלעלם ופאיד\dd{ה} אלעמר}
+\ar{اعلموا إخواني أسعدكم الله وإيانا بمرضاته أن العبادة ثمرة العلم وفائدة العمر}
+\tr{Know, my brothers, may God make you and us happy with His favour, that worship is the fruit of knowledge and the profit of life} (above, the manuscript; below, the \emph{Minhaj}).
+\end{passage}
+\noindent A later article by P.~Basharin \cite{basharin21}, not seen, returns to these manuscripts and may say the same.
+
+\find{Leaves very probably from al-Hamdani's \emph{Secrets of Wisdom}}{Cambridge University Library, T-S Ar.~29.46 and others; St Petersburg, Evr.-Arab.~II~2154. Read from the MiDRASH transcription, in part checked on photographs.}
+Al-Hamdani of San'a, a scholar of the tenth century, wrote on astronomy and the physics behind astrology in thirty treatises, of which one is in print. About 27 pages are very probably from this work and, to judge by their subjects, not from the printed treatise. No leaf names him. In his book on gold and silver he says that to trace heat to the ceaseless turning of the heavens would make it grow for ever, and that he ``gave it a chapter to itself'' in the \emph{Secrets of Wisdom} \cite[pp.~83--84]{jawharatayn}. The leaves have that chapter, with the same examples and the words ``we gave it this chapter to itself''. It shows that heat needs no turning:
+\begin{passage}
+\heb{אדא עדם אלנאר פי אליום אלשאתי אלשדיד אלברד ר[פ]ע מסמארא בארדא מן אלחדיד ותאבע עליה אלצרב פאכסבה דלך אלצרב אלחרארה אלמתזאידה חתי יכאד יחמר תם ו\sd{צ}עה עלי [כ]ר[ק]ה פאחרקהא}
+\tr{When he has no fire on a bitterly cold winter's day, he takes a cold iron nail and strikes it again and again. The striking gives it more and more heat, until it almost glows red. Then he lays it on a rag, and it burns the rag.}
+\end{passage}
+\noindent The writer explains climate by a mountain between San'a and the coast of Yemen. The leaves have not been compared with the printed treatise, nor with Y.~T.~Langermann's list of Arabic writings in Hebrew manuscripts \cite{langermann}.
+
+\find{An Arabic book of body marks, partly from the Sanskrit}{St Petersburg, Evr.-Arab.~II~2181. Read from the MiDRASH transcription.}
+A volume catalogued as ``a medical work'' teaches how to read rank, wealth, children and length of life from the body. Its chapter on girls gives verses 7 to 23 of a chapter of the Sanskrit \emph{Shardulakarna-avadana}, a Buddhist story that contains a manual of omens \cite{shardula}, one after another, with one verse moved. We found no mention of an Arabic translation of a Sanskrit book of this kind.
+\begin{passage}
+\heb{ומן כאן להא אתנאן ותלת[ון] סנ[א] מסתויה … ואש[ב]הת תלך אלאסנ[א]ן לבן אלבקר צפ[א] וחסנ[א] ולד[ת] אבנא ימלך}
+\tr{One who has thirty-two even teeth \dots, and those teeth are like cow's milk in clearness and beauty, bears a son who reigns.}
+
+\vspace{5pt}\noindent \textup{dvātriṃśad daśanā yasyāḥ sarve gokṣīrapāṇḍarāḥ / samaśikhari snigdhābhā rājānaṃ sā prasūyate} (13.12)
+\tr{She whose thirty-two teeth are all white as cow's milk, even at the tips and glossy, bears a king.}
+\end{passage}
+\noindent The signs of men follow the order of Varahamihira's \emph{Brihatsamhita} (sixth century), and the book cites ``one of the scholars of India''. It is a compilation, and parts of it have no known Indian source. The tenth-century \emph{Encyclopaedia of Pleasure} (\emph{Jawami' al-ladhdha}) may quote it and has not been compared.
+
+\find{A theology by a Karramite}{St Petersburg, Evr.-Arab.~II~1224, images 5--92, and II~623. Read from the MiDRASH transcription.}
+The Karramites were a Muslim school of eastern Iran, founded by Muhammad ibn Karram (died 869). What they taught about God is known almost wholly from opponents, who reported that they made God a body. In 2016 no complete theological treatise of theirs was known \cite[p.~253]{zysow}. This book, of the second quarter of the eleventh century or near it, lacks its beginning and end but is one of their own. It shows the school divided over the word ``body'':
+\begin{passage}
+\heb{פאן אלאכתרין מן אצחאב אבו עבד אללה מחמד בן כראם … מנעו אטלאק דלך עלי אללה תעאלא וקאלו לא נצפה אלא במא וצף בה נפסה … ודהב סאיר אצחאבנא אלא צחה אטלאק דלך עלי אללה ודלך אר\sd{צ}י אלטריקין ענדי}
+\tr{Most of the companions of Abu 'Abd Allah Muhammad ibn Karram \dots\ refused to apply the word to God and said: We describe Him only by what He has described Himself by. \dots\ The rest of our companions held that it is right to apply the word to God, and that is the more pleasing of the two ways to me.}
+\end{passage}
+\noindent By ``body'' the author means a thing that exists in its own right. He excludes limbs and bulk. A.~Ya.~Borisov printed some lines of the book in 1935 as an unidentified Muslim work \cite{borisov}. S.~Schmidtke's catalogue \cite{schmidtke}, whose full entry we have not seen, notes that not everything in the volume belongs to the work it is listed under.
+
+\find{Seventeen passages from a lost book by Abu Hashim al-Jubba'i}{St Petersburg, Evr.-Arab.~I~3097, II~2790 and I~3124. Read from the MiDRASH transcription.}
+Abu Hashim (died 933) founded the leading branch of the Mu'tazila, the rationalist school of Islamic theology. None of his books is known to survive whole. Three manuscripts hold parts of a commentary on one of them, probably by 'Abd al-Jabbar (died 1025), which quotes the book section by section before explaining it: ``our shaykh Abu Hashim said, in this book and elsewhere''. Seventeen of the quotations can be read in whole or in part. Their subject is how a person who has just reached the age of reason comes to know God. In one of them God puts a first thought into the mind, which includes these words:
+\begin{passage}
+\heb{אלאנצאף מע וגובה עלי פאעלה פיה \sd{צ}רר ואל\sd{ט}לם מע קבחה נפע לפאעלה}
+\tr{Justice, though it is a duty, brings harm to the one who does it, and wrong, though it is bad, is profit to the one who does it.}
+\end{passage}
+\noindent No leaf gives a title. Ten leaves of another commentary on Abu Hashim were printed in 2020 \cite{jmih}; its editors do not mention these three manuscripts. Schmidtke's catalogue \cite{schmidtke}, whose full text we have not seen, may list them.
+
+\group{Company papers, a notary, a pension file and a newspaper}
+
+\find{Captain Kidd's letters to the Dutch in India, 1697}{The Hague, Nationaal Archief, 1.04.02 (Dutch East India Company), no.~1593 and others. Read from photographs.}
+William Kidd sailed from England in 1696 to hunt pirates and was hanged for piracy and murder in 1701. In November and December 1697 he lay off two Dutch forts in south-west India and wrote to them four times. One letter survives in English, in a clerk's copy (Figure~\ref{fig:kidd}); one in Dutch translation; two in summary. The English one, the last of the four, was written nine days after he took a ship from Surat, one of the captures for which he was tried:
+\begin{passage}
+\noindent when he understood wee ware English he produced a pass from ye.\ English, and a nother from ye.\ dutch which I took no notice of but proceded according to ye.\ first pass
+\end{passage}
+\noindent The first pass was French, and in Kidd's view made the ship fair prize. In his narrative of 1699 it is the only one he mentions \cite{dalton}. A sailor said that year that there had been others; here Kidd says so himself, within days. The Dutch papers also describe him, ``elderly and beginning to go grey, of a fair height, stout and thick-set''. We found the letters nowhere in print; the notes of R.~C.~Ritchie's study \cite{ritchie}, not seen in full, may cite them.
+
+\begin{figure}[H]
+\centering\includegraphics[width=.45\textwidth]{figures/kidd.jpg}
+\caption{Kidd to the Dutch at Quilon, 2 December 1697, in a clerk's copy. The passes are in lines 3 to 8. Photograph: Nationaal Archief, 1.04.02, no.~1593, image 0613, CC0.}\label{fig:kidd}
+\end{figure}
+
+\find{Wills of two French soldiers of the \emph{Batavia}, and probably of two more, 1628}{Amsterdam City Archives, 5075 (notaries), inv.~397B. Read from the archive's machine transcription.}
+The \emph{Batavia} was wrecked off Western Australia in June 1629, and a group of the survivors murdered more than a hundred others. In July their leader sent a letter to five French soldiers who were holding out on another island, to win them over. They did not come. The commander's journal gives little more than their names \cite{pelsaert}. Wills made before one Amsterdam notary in September and October 1628 carry the names of four of them. Two of the four name the ship. They are those of Jean Bonhiver of Sedan and of Jean Hangard. Hangard left one half of his goods to these heirs:
+\begin{passage}
+\noindent Philipps, Daniel, en Isacq hangard ses trois enfans
+\tr{Philipps, Daniel and Isacq Hangard, his three children.}
+\end{passage}
+\noindent In the other two, of Jan Renau and Thomas de Villeur, no ship's name was read, and they rest on the names, the trade and the date. In De Villeur's the machine has ``Santt'' where the name should stand. The photographs of pages 98 and 184 may decide.
+
+\find{Thomas A.~Sorrell, \emph{Hidden Crimes in America}, 1901}{US National Archives, Navy pension file, record 64719166. Read from the archive's machine transcription.}
+The printed autobiography, 20 pages long, of a Black sailor, fireman and racehorse trainer from Baltimore. He published it himself in Washington and filed a copy with his claim for a pension. We found no writer who cites it. He tells of going to sea in 1860 on a supposed merchantman:
+\begin{passage}
+\noindent When we got out to sea, we discovered ``stocks'' below and that she was bound to Africa to get slaves and return to the South before the rebellion broke out. \dots\ Later the captain, mate and second mate died and were buried at sea. Shortly afterward the ship sprang aleak, and began to sink. \dots\ I think I am the only survivor of that crew.
+\end{passage}
+\noindent The pension examiner who asked him about the officers in 1902 reported that ``he could tell no living man about that''. Navy records confirm his service, and a report of the House of Representatives gives both his names, Sorrell and Thomas A.~Martin. The slave ship rests on his word alone. Pages 2 and 3 have no transcription; the photographs, or the copies deposited in the Library of Congress, would supply them.
+
+\find{O.~Henry, ``McManus, Professional'', 1903}{\emph{The Wichita Daily Eagle}, 9 August 1903, Library of Congress, image 18. Read from photographs.}
+In 1938 O.~Henry's bibliographer found this title in the copyright register and asked: ``Where is, or ever was, that story? And what has become of it?'' \cite[p.~9]{clarkson}. It is here, about 3,000 words, signed ``Olivier Henry'' and copyrighted by Sydney Porter; O.~Henry was William Sydney Porter (Figure~\ref{fig:ohenry}). A ball player out of work hires himself out as a hospital nurse and stops a surgeon who is writing a book on appendicitis from operating on a boy of ten. The surgeon asks where he was trained:
+\begin{passage}
+\noindent ``Barney Gilligan's East Side Gymnasium.'' The nurse's voice split the air as keen as one of the doctor's scalpels. ``Want to see my diploma?'' He bent over Number Nine. ``Turn my finger loose, kid, and we'll make a home run.''
+\end{passage}
+\noindent The story is not in the volumes at Project Gutenberg or in the contents of the Library of America volume of 2021. R.~C.~Harris's reference guide \cite{harris}, not seen, would show whether anyone located it after 1938.
+
+\begin{figure}[H]
+\centering\includegraphics[width=.8\textwidth]{figures/ohenry.jpg}
+\caption{\emph{The Wichita Daily Eagle}, Sunday 9 August 1903. Photograph: Library of Congress, \emph{Chronicling America}, public domain.}\label{fig:ohenry}
+\end{figure}
+
+\section{Where the texts were}\label{sec:where}
+
+None of the twelve was found in text that a scholar had typed or printed, though the fourth had been printed under another name. We followed 66 leads in such text. They gave 26 results, none as large as the largest of the twelve. Such text has been read at least once, by the person who typed it.
+
+All twelve came from page images. For nine of them another project's machine had already turned the images into text; for three, al-Ya'qubi, Kepler and the Greek Galen, the AI read the photographs. Table~\ref{tab:where} sets each beside the description it lay under.
+
+\begin{table}[H]
+\caption{What the texts were known as. ``Transcription'': found in machine-made text; ``photograph'': found by reading the images.}\label{tab:where}
+\small
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}Xl@{}}
+\toprule
+& Text & Described as & Found in \\
+\midrule
+1 & Al-Ya'qubi, \emph{History} & anonymous history of the caliphs & photograph \\
+2 & Kepler to Calvisius, 1607 & excerpts from a printed book & photograph \\
+3 & Greek summaries of Galen & a small medical work (Munich); extracts from Galen (Vatican) & photograph \\
+4 & Preface of the \emph{Minhaj al-'abidin} & lost book by al-Hallaj & transcription \\
+5 & Al-Hamdani, \emph{Secrets of Wisdom} (very probably) & ``a work on astronomy'' (St Petersburg part) & transcription \\
+6 & Arabic book of body marks & ``a medical work'' & transcription \\
+7 & Karramite theology & listed under a Mu'tazili book & transcription \\
+8 & Commentary on Abu Hashim & no description found & transcription \\
+9 & Letters of Captain Kidd & minutes and day books of a Dutch commissioner in India & transcription \\
+10 & Wills of the \emph{Batavia}'s soldiers & a notary's volume for September to December 1628 & transcription \\
+11 & Sorrell, \emph{Hidden Crimes in America} & exhibit in a pension file & transcription \\
+12 & O.~Henry, ``McManus, Professional'' & a page of a newspaper & transcription \\
+
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The transcriptions did not have to be good. In one of the wills the machine has the ship's name as ``bataria'', in another as ``Battaria''. That was enough to find the page. To establish the text somebody must still read the photograph. For five of the twelve (6, 7, 8, 10 and 11) that has not been done, and for one (5) only in part.
+
+\section{How the identifications held up}\label{sec:checks}
+
+We gave 111 identifications from the search, the twelve among them, to fresh AI readers with the task of refuting them: by reading the source again, where they could, before they saw our transcription, and by looking for anyone who had said the same. Table~\ref{tab:checks} gives the outcome.
+
+\begin{table}[H]
+\caption{Outcome of the attempt to refute 111 identifications.}\label{tab:checks}
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Outcome & Number \\
+\midrule
+Held, source read again & 23 \\
+Held, source not available to read again & 25 \\
+True, but smaller than claimed & 36 \\
+Undecided: one named book or photograph decides it & 23 \\
+Already known & 4 \\
+\midrule
+Total & 111 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Where the source could be read again, our transcriptions were nearly always right. The claims built on them were often too strong. The twelve were checked once more for this paper, and some shrank again. Four wills of the \emph{Batavia}'s soldiers became two and probably two more, since only two of the four name the ship. The Vatican Galen proved to be listed in a catalogue of 1888, as extracts.
+
+\section{Limits}\label{sec:limits}
+
+No specialist has yet confirmed any of the twelve. The same kind of AI system found, read and checked them, so the checks may repeat its mistakes. That a text is unnoticed means that we did not find it in the literature we could open. Much scholarship is not online, and we did not see all that is; the page for each text in the repository names the works that we did not see and that matter most. Corrections are welcome, as issues in the repository.
+
+\subsection*{Acknowledgements}Texts 4 to 8 were found in the automatic transcriptions of the MiDRASH project, released under CC~BY~4.0 \cite{midrash}, and could not have been found without them. Texts 9 and 10 were found in transcriptions published by the Dutch National Archives with the Huygens Institute, and by the Amsterdam City Archives; 11 and 12 in those of the US National Archives and the Library of Congress. The originals are kept by the Bavarian State Library, the Smithsonian Libraries, the Vatican Library, the National Library of Russia, Cambridge University Library and the archives named above.
+
+\begin{thebibliography}{99}\small
+\bibitem{jmih} C.~Adang and others, \emph{Jewish-Muslim Intellectual History Entangled} (Cambridge: Open Book, 2020), text~1.
+\bibitem{anthony} S.~W.~Anthony, ``Was Ibn Wadih al-Ya'qubi a Shi'ite historian? The state of the question'', \emph{Al-'Usur al-Wusta} 24 (2016), 15--41, at p.~25.
+\bibitem{basharin} P.~Basharin, ``Mesto traktata al-Khalladzha \emph{Kitab as-saykhur fi nakd ad-daykhur} v ranney sufiyskoy traditsii'', \emph{Pax Islamica} 1(2) (2009), 35--52, \href{https://doi.org/10.24848/islmlg.02.1.03}{doi:10.24848/islmlg.02.1.03}.
+\bibitem{basharin21} P.~Basharin, ``Judeo-Arabic literature from the Abraham Firkovich Collection'', \emph{Manuscripta Orientalia} 27/2 (2021), 27--37.
+\bibitem{borisov} A.~Ya.~Borisov, ``Mu'tazilitskie rukopisi Gosudarstvennoi Publichnoi biblioteki v Leningrade'', \emph{Bibliografiya Vostoka} 8--9 (1935), 69--95, at p.~77, n.~1.
+\bibitem{clarkson} P.~S.~Clarkson, \emph{A Bibliography of William Sydney Porter (O.~Henry)} (1938).
+\bibitem{laura} Á.~Cuéllar and G.~Vega García-Luengos, ``\emph{La francesa Laura}. El hallazgo de una nueva comedia del Lope de Vega último'', \emph{Anuario Lope de Vega} 29 (2023), 131--198, \href{https://doi.org/10.5565/rev/anuariolopedevega.492}{doi:10.5565/rev/anuariolopedevega.492}.
+\bibitem{dalton} C.~N.~Dalton, \emph{The Real Captain Kidd} (1911), appendix~B.
+\bibitem{fenton} P.~B.~Fenton, ``Les traces d'al-Hallag, martyr mystique de l'islam, dans la tradition juive'', \emph{Annales islamologiques} 35 (2001), 101--127, at p.~103.
+\bibitem{globalise} GLOBALISE, Huygens Institute, \url{https://globalise.nl}.
+\bibitem{jawharatayn} al-Hamdani, \emph{Kitab al-Jawharatayn}, ed.\ A.~F.~Basha (Cairo, 2009).
+\bibitem{hardt} I.~Hardt, \emph{Catalogus codicum manuscriptorum Graecorum Bibliothecae Regiae Bavaricae}, vol.~5 (Munich, 1812), pp.~318--319.
+\bibitem{harris} R.~C.~Harris, \emph{William Sydney Porter (O.~Henry): A Reference Guide} (1980).
+\bibitem{kgw} J.~Kepler, \emph{Gesammelte Werke} (Munich): XVI, ed.\ M.~Caspar (1954); XXII (2017).
+\bibitem{langermann} Y.~T.~Langermann, ``Arabic writings in Hebrew manuscripts: a preliminary relisting'', \emph{Arabic Sciences and Philosophy} 6 (1996), 137--160.
+\bibitem{massignon} L.~Massignon, \emph{Essai sur les origines du lexique technique de la mystique musulmane}, 2nd ed.\ (Paris, 1954), p.~447.
+\bibitem{shardula} \emph{The Sardulakarnavadana}, ed.\ S.~Mukhopadhyaya (Santiniketan, 1954).
+\bibitem{yale} ``OpenAI's latest model cracked a historical mystery. That's a warning for the future'', \emph{TechCrunch}, 30 November 2026.
+\bibitem{overwien} O.~Overwien, \emph{Medizinische Lehrwerke aus dem spätantiken Alexandria} (Berlin: De Gruyter, 2019), pp.~223--224.
+\bibitem{pelsaert} F.~Pelsaert, journal, tr.\ A.~de~Jong, Western Australian Museum, Report 136b (2017), ff.~248v, 312r.
+\bibitem{ritchie} R.~C.~Ritchie, \emph{Captain Kidd and the War against the Pirates} (Cambridge, Mass., 1986).
+\bibitem{schmidtke} S.~Schmidtke, ``Mu'tazili manuscripts in the Abraham Firkovitch Collection, St.~Petersburg'', in \emph{A Common Rationality} (2007), 377--462.
+\bibitem{stevenson} H.~Stevenson, \emph{Codices manuscripti Graeci Reginae Svecorum et Pii PP.~II} (Rome, 1888), pp.~122--123.
+\bibitem{midrash} D.~Stoekl Ben Ezra and others, \emph{MiDRASH Automatic Transcriptions of the Cairo Geniza Fragments} (2025), \href{https://doi.org/10.5281/zenodo.17734473}{doi:10.5281/zenodo.17734473}.
+\bibitem{houtsma} al-Ya'qubi, \emph{Ibn-Wadhih qui dicitur al-Ja'qubi Historiae}, ed.\ M.~Th.~Houtsma, 2~vols (Leiden, 1883).
+\bibitem{yaqubi2018} al-Ya'qubi, \emph{The Works of Ibn Wadih al-Ya'qubi: An English Translation}, vol.~3 (Leiden: Brill, 2018).
+\bibitem{zysow} A.~Zysow, ``Karramiyya'', in \emph{The Oxford Handbook of Islamic Theology} (2016), 252--262.
+\end{thebibliography}
+\end{document}
