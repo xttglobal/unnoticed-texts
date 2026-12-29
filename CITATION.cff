@@ -18,6 +18,7 @@ keywords:
   - Cairo Geniza
   - Judaeo-Arabic
 date-released: 2026-12-29
+doi: "10.5281/zenodo.25744428"
 preferred-citation:
   type: unpublished
   title: "Finding unnoticed texts in digitised archives with AI"
@@ -27,3 +28,5 @@ preferred-citation:
       affiliation: XTT
       orcid: "https://orcid.org/0009-0002-4023-0380"
   year: 2026
+  doi: "10.5281/zenodo.25744428"
+  url: "https://doi.org/10.5281/zenodo.25744428"

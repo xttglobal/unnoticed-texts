@@ -1,7 +1,7 @@
 # Unnoticed texts
 
 Paper: [*Finding unnoticed texts in digitised archives with AI*](paper/paper.pdf)
-(DOI to be added).
+([doi:10.5281/zenodo.25744428](https://doi.org/10.5281/zenodo.25744428)).
 
 Julius Chandler, XTT. The identifications, transcriptions and translations in the paper and in this
 repository were produced by AI systems in research directed by the author at XTT.
